@@ -62,7 +62,8 @@ Decisions: restore the existing Supabase project; email-link sign-in; leads go t
 
 Still open:
 - Security checks: signed-out visitors passed (6/6); signed-in, owner and admin checks still to run
-- Test data left in the database by the security setup (4 rls-test accounts, a hidden test gym, CrossFit Wynwood's test owner) to clean up
+  (the rls-test accounts were deleted on Dec 14, 2026, so these checks need fresh test accounts, removed again afterwards)
+- ✔ Done Dec 14, 2026: test data cleaned up (4 rls-test accounts and the hidden test gym deleted; no gym had a test owner left)
 - Supabase dashboard: set the Site URL and redirect URLs; connect your own email sender before launch
 
 ✅ Check: security review (one user can't see another's data), full test from sign-up to a gym receiving a lead, Netlify error logs clean.
